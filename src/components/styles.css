@@ -1,0 +1,56 @@
+.addtask {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid black;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.searchtask { 
+    padding: 10px 65px;
+    margin: 5px;
+    border: 1px solid black;
+    border-radius: 4px;
+    font-size: 16px;
+
+}
+.searchtask::placeholder{
+    text-align: center;
+}
+button {
+    background-color: green;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: brown;
+}
+
+.delete-button {
+    background-color: green;
+    border:1p;
+    padding: 10px 16px;
+    color: white;
+    border-radius: 4px;
+}
+
+.delete-button:hover {
+    background-color: red;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 8px;
+    border-bottom: 1px solid white;
+}
+
+span {
+    margin: 0 20px;
+    padding: 5px;
+}
+
